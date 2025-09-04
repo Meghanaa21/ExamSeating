@@ -1,0 +1,9 @@
+Hall 1 (3x3):
+Meghana(maths)	Vishnu(physics)	Bhuvana(maths)	
+Meenakshi(physics)	Sreeja(chemistry)	Ram(Math)	
+Preethi(maths)	Krishna(Physics)	Jahnavi(chemistry)	
+-------------------
+Hall 2 (2x2):
+Sunayana(Chemistry)	Mahitha(Physics)	
+Varsha(Math)	[Empty]	
+-------------------
